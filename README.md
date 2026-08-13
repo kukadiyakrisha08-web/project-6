@@ -200,7 +200,7 @@ Some features that can be added in the future:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Krisha Kukadiya**
 
 > Developed as a Python project to practice file handling, classes, functions, and basic CRUD operations.
 
